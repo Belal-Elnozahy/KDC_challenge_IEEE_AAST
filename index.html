@@ -511,14 +511,14 @@
   <header class="site-header">
     <div class="ieee-tag">IEEE · CYBERSECURITY COMMITTEE</div>
     <h1>KDC <span>Challenge</span> Pack</h1>
-    <p>Key Distribution Center · Protocol Analysis · Cryptography · 3 Challenges</p>
+    <p>Key Distribution Center · Protocol Analysis · Cryptography </p>
   </header>
 
   <div class="scenario">
     <h2>Mission Briefing</h2>
     <p>
-      You are a security analyst at <strong style="color:#fff">NetSecCorp</strong>.
-      The company uses a symmetric KDC-based authentication system where two parties
+      You are a security analyst at <strong style="color:#fff">IEEE AAST</strong>.
+      The Branch uses a symmetric KDC-based authentication system where two parties
       (<strong style="color:#00e676">A</strong> = Initiator and <strong style="color:#7c4dff">B</strong> = Responder)
       must establish a shared session key through the <strong style="color:#00c6ff">Key Distribution Center (KDC)</strong>.
       An attacker has intercepted traffic. Your job is to trace the protocol steps,
@@ -606,14 +606,13 @@
         <div class="story-box">
           Alice wants to communicate securely with Bob. She contacts the KDC with her request and a nonce <strong style="color:var(--amber)">N₁ = 4829</strong>.
           The KDC responds with an encrypted package (Step 2). The packet was accidentally logged in Base64.
-          Decode it and find the hidden flag inside.
         </div>
         <div class="data-block">
           <div class="data-label">CAPTURED PACKET — STEP 2 RESPONSE</div>
           eyAidXNlciI6ICJBbGljZSIsICJ0YXJnZXQiOiAiQm9iIiwgIk4xIjogIjQ4MjkiLCAic2Vzc2lvbl9rZXkiOiAiS3NfQUJDXzc3NyIsICJlbmNyeXB0ZWRfZm9yX2IiOiAiRV9LYlsga3NfQUJDXzc3NywgSURfQWxpY2UgXSIsICJmbGFnIjogIklFRUVfQ1lCe04xX0lzX1RoZV9Ob25jZX0iIH0=
         </div>
         <button class="hint-toggle" onclick="toggleHint(this)">▸ show hint</button>
-        <div class="hint-content">Use CyberChef → "From Base64", or Python: <span style="color:#7fff7f">import base64; print(base64.b64decode("...").decode())</span>. Read every field in the result carefully.</div>
+        <div class="hint-content">CyberChef</div>
         <div class="flag-zone">
           <div class="flag-label">submit flag</div>
           <div class="flag-row">
@@ -662,7 +661,7 @@
           <li>Q3: What is this attack called? — The flag is: <span style="color:var(--amber)">IEEE_CYB{attack_name}</span> with underscores, no spaces</li>
         </ul>
         <button class="hint-toggle" onclick="toggleHint(this)">▸ show hint</button>
-        <div class="hint-content">f(N₂) = N₂ − 1. The attacker replays E_Ks[N₂] but cannot produce the correct f(N₂) without Ks. The attack name is two words.</div>
+        <div class="hint-content">f(N₂) = N₂ − 1. The attacker replays E_Ks[N₂] but cannot produce the correct f(N₂) without Ks</div>
         <div class="flag-zone">
           <div class="flag-label">submit flag</div>
           <div class="flag-row">
@@ -755,7 +754,7 @@
   </div>
 
   <div class="footer">
-    <p>IEEE · Cybersecurity Committee · KDC Challenge Pack</p>
+    <p>IEEE · KDC Challenge Pack</p>
     <p style="margin-top:6px;"><span>Key Distribution Center</span> · Symmetric Key Cryptography · Protocol Security</p>
   </div>
 
