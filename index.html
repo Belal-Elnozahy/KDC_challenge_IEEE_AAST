@@ -912,12 +912,12 @@
 
 <script>
   // Helper to hash the input
-  const _h = async (s) => {
-    try {
-      const b = new TextEncoder().encode(s.trim().toUpperCase());
-      const d = await crypto.subtle.digest('SHA-256', b);
-      return Array.from(new Uint8Array(d)).map(x => x.toString(16).padStart(2, '0')).join('');
-    } catch (e) {
+  async function _h(s) {
+    // We removed .toUpperCase() so it matches your mixed-case flags
+    const b = new TextEncoder().encode(s.trim()); 
+    const r = await crypto.subtle.digest('SHA-256', b);
+    return Array.from(new Uint8Array(r)).map(x => x.toString(16).padStart(2, '0')).join('');
+} catch (e) {
       console.error("Crypto failed. Are you running on HTTPS or Localhost?");
       return "";
     }
