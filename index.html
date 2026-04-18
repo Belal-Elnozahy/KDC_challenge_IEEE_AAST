@@ -39,7 +39,6 @@
     overflow-x: hidden;
   }
 
-  /* grid background */
   body::before {
     content: '';
     position: fixed;
@@ -60,7 +59,6 @@
     z-index: 1;
   }
 
-  /* ── HEADER ── */
   .site-header {
     text-align: center;
     margin-bottom: 48px;
@@ -114,7 +112,6 @@
     letter-spacing: 0.05em;
   }
 
-  /* ── SCENARIO BOX ── */
   .scenario {
     background: var(--panel);
     border: 1px solid var(--border);
@@ -148,10 +145,7 @@
 
   .scenario p { color: var(--text); font-size: 12px; }
 
-  /* ── PROTOCOL DIAGRAM ── */
-  .diagram-section {
-    margin-bottom: 40px;
-  }
+  .diagram-section { margin-bottom: 40px; }
 
   .section-title {
     font-family: var(--head);
@@ -188,10 +182,7 @@
     padding: 0 20px;
   }
 
-  .actor {
-    text-align: center;
-    width: 100px;
-  }
+  .actor { text-align: center; width: 100px; }
 
   .actor-icon {
     width: 56px; height: 56px;
@@ -200,25 +191,16 @@
     margin: 0 auto 8px;
     font-size: 22px;
     border: 2px solid;
-    position: relative;
   }
 
   .actor-icon.a { border-color: #00e676; background: rgba(0,230,118,0.08); }
   .actor-icon.kdc { border-color: #00c6ff; background: rgba(0,198,255,0.08); }
   .actor-icon.b { border-color: #7c4dff; background: rgba(124,77,255,0.08); }
 
-  .actor-label {
-    font-family: var(--head);
-    font-size: 13px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-  }
-
+  .actor-label { font-family: var(--head); font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; }
   .actor-label.a { color: #00e676; }
   .actor-label.kdc { color: #00c6ff; }
   .actor-label.b { color: #7c4dff; }
-
   .actor-sub { font-size: 10px; color: var(--text3); margin-top: 2px; }
 
   .flow-step {
@@ -230,7 +212,6 @@
     margin-bottom: 6px;
     transition: background 0.2s;
     cursor: default;
-    position: relative;
   }
 
   .flow-step:hover { background: rgba(255,255,255,0.03); }
@@ -245,25 +226,6 @@
     flex-shrink: 0;
   }
 
-  .flow-arrow {
-    flex: 1;
-    height: 1px;
-    position: relative;
-    display: flex;
-    align-items: center;
-  }
-
-  .arrow-line {
-    flex: 1;
-    height: 1px;
-    position: relative;
-  }
-
-  .arrow-tip {
-    width: 0; height: 0;
-    flex-shrink: 0;
-  }
-
   .flow-label {
     font-family: var(--mono);
     font-size: 11px;
@@ -275,15 +237,9 @@
     border: 1px solid rgba(255,255,255,0.04);
   }
 
-  .flow-label em {
-    color: var(--amber);
-    font-style: normal;
-  }
-
-  /* direction indicators */
+  .flow-label em { color: var(--amber); font-style: normal; }
   .dir { font-size: 10px; color: var(--text3); min-width: 100px; text-align: center; font-family: var(--mono); }
 
-  /* ── CHALLENGE CARDS ── */
   .challenges { display: flex; flex-direction: column; gap: 24px; }
 
   .challenge-card {
@@ -305,15 +261,7 @@
     background: rgba(255,255,255,0.015);
   }
 
-  .chal-num {
-    font-family: var(--mono);
-    font-size: 22px;
-    font-weight: 700;
-    opacity: 0.15;
-    color: #fff;
-    min-width: 36px;
-  }
-
+  .chal-num { font-family: var(--mono); font-size: 22px; font-weight: 700; opacity: 0.15; color: #fff; min-width: 36px; }
   .chal-info { flex: 1; }
 
   .chal-title {
@@ -326,33 +274,14 @@
     line-height: 1.2;
   }
 
-  .chal-meta {
-    display: flex;
-    gap: 8px;
-    margin-top: 5px;
-    align-items: center;
-    flex-wrap: wrap;
-  }
+  .chal-meta { display: flex; gap: 8px; margin-top: 5px; align-items: center; flex-wrap: wrap; }
 
-  .tag {
-    font-family: var(--mono);
-    font-size: 10px;
-    padding: 2px 8px;
-    border-radius: 2px;
-    letter-spacing: 0.05em;
-  }
-
+  .tag { font-family: var(--mono); font-size: 10px; padding: 2px 8px; border-radius: 2px; letter-spacing: 0.05em; }
   .tag.easy { background: rgba(0,230,118,0.1); color: #00e676; border: 1px solid rgba(0,230,118,0.2); }
   .tag.medium { background: rgba(255,171,0,0.1); color: #ffab00; border: 1px solid rgba(255,171,0,0.2); }
   .tag.hard { background: rgba(255,23,68,0.1); color: #ff1744; border: 1px solid rgba(255,23,68,0.2); }
   .tag.topic { background: rgba(0,198,255,0.07); color: var(--accent); border: 1px solid rgba(0,198,255,0.15); }
-
-  .pts {
-    font-family: var(--mono);
-    font-size: 11px;
-    color: var(--amber);
-    margin-left: auto;
-  }
+  .pts { font-family: var(--mono); font-size: 11px; color: var(--amber); margin-left: auto; }
 
   .card-body { padding: 20px; }
 
@@ -403,14 +332,8 @@
     align-items: flex-start;
   }
 
-  .task-list li::before {
-    content: '▸';
-    color: var(--accent);
-    flex-shrink: 0;
-    margin-top: 1px;
-  }
+  .task-list li::before { content: '▸'; color: var(--accent); flex-shrink: 0; margin-top: 1px; }
 
-  /* ── FLAG INPUT ── */
   .flag-zone {
     margin-top: 20px;
     padding-top: 16px;
@@ -426,11 +349,7 @@
     text-transform: uppercase;
   }
 
-  .flag-row {
-    display: flex;
-    gap: 8px;
-    align-items: stretch;
-  }
+  .flag-row { display: flex; gap: 8px; align-items: stretch; }
 
   .flag-input {
     flex: 1;
@@ -446,23 +365,9 @@
   }
 
   .flag-input::placeholder { color: var(--text3); }
-
-  .flag-input:focus {
-    border-color: var(--accent);
-    box-shadow: 0 0 0 2px rgba(0,198,255,0.1);
-  }
-
-  .flag-input.correct {
-    border-color: var(--green);
-    box-shadow: 0 0 0 2px rgba(0,230,118,0.1);
-    color: var(--green);
-  }
-
-  .flag-input.wrong {
-    border-color: var(--red);
-    box-shadow: 0 0 0 2px rgba(255,23,68,0.1);
-    animation: shake 0.3s ease;
-  }
+  .flag-input:focus { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(0,198,255,0.1); }
+  .flag-input.correct { border-color: var(--green); box-shadow: 0 0 0 2px rgba(0,230,118,0.1); color: var(--green); }
+  .flag-input.wrong { border-color: var(--red); box-shadow: 0 0 0 2px rgba(255,23,68,0.1); animation: shake 0.3s ease; }
 
   @keyframes shake {
     0%,100% { transform: translateX(0); }
@@ -485,10 +390,7 @@
     flex-shrink: 0;
   }
 
-  .submit-btn:hover {
-    background: rgba(0,198,255,0.08);
-    border-color: var(--accent);
-  }
+  .submit-btn:hover { background: rgba(0,198,255,0.08); border-color: var(--accent); }
 
   .flag-feedback {
     margin-top: 8px;
@@ -521,7 +423,6 @@
 
   .solved-banner.show { display: flex; }
 
-  /* ── HINT ── */
   .hint-toggle {
     background: none;
     border: none;
@@ -554,7 +455,6 @@
 
   .hint-content.open { display: block; }
 
-  /* ── SCOREBOARD ── */
   .scoreboard {
     background: var(--panel);
     border: 1px solid var(--border);
@@ -572,7 +472,6 @@
   }
 
   .score-row:last-child { border-bottom: none; }
-
   .score-chal { font-size: 12px; color: var(--text2); }
   .score-pts { font-family: var(--mono); font-size: 13px; color: var(--amber); }
   .score-status { font-family: var(--mono); font-size: 11px; }
@@ -591,7 +490,6 @@
   .total-label { font-family: var(--head); font-size: 16px; font-weight: 600; color: #fff; text-transform: uppercase; letter-spacing: 0.08em; }
   .total-num { font-family: var(--mono); font-size: 28px; color: var(--accent); }
 
-  /* ── FOOTER ── */
   .footer {
     text-align: center;
     margin-top: 48px;
@@ -610,14 +508,12 @@
 
 <div class="container">
 
-  <!-- HEADER -->
   <header class="site-header">
     <div class="ieee-tag">IEEE · CYBERSECURITY COMMITTEE</div>
     <h1>KDC <span>Challenge</span> Pack</h1>
-    <p>Key Distribution Center · Protocol Analysis · Cryptography · 3 Challenges </p>
+    <p>Key Distribution Center · Protocol Analysis · Cryptography · 3 Challenges</p>
   </header>
 
-  <!-- SCENARIO -->
   <div class="scenario">
     <h2>Mission Briefing</h2>
     <p>
@@ -630,11 +526,9 @@
     </p>
   </div>
 
-  <!-- PROTOCOL DIAGRAM -->
   <div class="diagram-section">
     <div class="section-title">Protocol flow — exactly as explained in session</div>
     <div class="protocol-flow">
-
       <div class="flow-actors">
         <div class="actor">
           <div class="actor-icon a">A</div>
@@ -654,61 +548,43 @@
       </div>
 
       <div style="padding: 0 8px;">
-
         <div class="flow-step">
           <div class="step-badge" style="background:rgba(0,230,118,0.1);color:#00e676;border:1px solid rgba(0,230,118,0.2);">1</div>
           <div class="dir" style="color:#00e676; text-align:right;">A ──────→ KDC</div>
           <div class="flow-label">Request ‖ <em>N₁</em>&nbsp;&nbsp;&nbsp;// N₁ = nonce, request contains ID of A and B</div>
         </div>
-
         <div class="flow-step">
           <div class="step-badge" style="background:rgba(0,198,255,0.1);color:#00c6ff;border:1px solid rgba(0,198,255,0.2);">2</div>
           <div class="dir" style="color:#00c6ff; text-align:right;">KDC ─────→ A</div>
           <div class="flow-label">E<sub>Ka</sub> [ Ks ‖ Request ‖ <em>N₁</em> ‖ E<sub>Kb</sub>(Ks, ID<sub>A</sub>) ]&nbsp;&nbsp;// encrypted with A's master key</div>
         </div>
-
         <div class="flow-step">
           <div class="step-badge" style="background:rgba(124,77,255,0.1);color:#7c4dff;border:1px solid rgba(124,77,255,0.2);">3</div>
           <div class="dir" style="color:#7c4dff;">A ──────────────────────────→ B</div>
           <div class="flow-label">E<sub>Kb</sub> [ Ks ‖ ID<sub>A</sub> ]&nbsp;&nbsp;// A forwards B's portion</div>
         </div>
-
         <div class="flow-step">
           <div class="step-badge" style="background:rgba(255,171,0,0.1);color:#ffab00;border:1px solid rgba(255,171,0,0.2);">4</div>
           <div class="dir" style="color:#ffab00;">B ──────────────────────────→ A</div>
           <div class="flow-label">E<sub>Ks</sub> [ <em>N₂</em> ]&nbsp;&nbsp;// B generates new nonce, proves it has Ks</div>
         </div>
-
         <div class="flow-step">
           <div class="step-badge" style="background:rgba(255,23,68,0.1);color:#ff6b6b;border:1px solid rgba(255,23,68,0.2);">5</div>
           <div class="dir" style="color:#ff6b6b;">A ──────────────────────────→ B</div>
           <div class="flow-label">E<sub>Ks</sub> [ f(N₂) ]&nbsp;&nbsp;// A proves it can decrypt Ks, applies function to N₂</div>
         </div>
-
       </div>
 
       <div style="display:flex; gap:24px; margin-top:16px; padding: 12px 16px; background:rgba(255,255,255,0.015); border-radius:4px; flex-wrap:wrap;">
-        <div style="font-size:11px; color:var(--text3); font-family:var(--mono);">
-          <span style="color:var(--text2);">Ka</span> = A's secret master key with KDC
-        </div>
-        <div style="font-size:11px; color:var(--text3); font-family:var(--mono);">
-          <span style="color:var(--text2);">Kb</span> = B's secret master key with KDC
-        </div>
-        <div style="font-size:11px; color:var(--text3); font-family:var(--mono);">
-          <span style="color:var(--text2);">Ks</span> = session key (generated by KDC)
-        </div>
-        <div style="font-size:11px; color:var(--text3); font-family:var(--mono);">
-          <span style="color:var(--text2);">N1, N2</span> = nonces (random numbers used once)
-        </div>
-        <div style="font-size:11px; color:var(--text3); font-family:var(--mono);">
-          <span style="color:var(--text2);">f(N2)</span> = N2 - 1 (or any agreed transform)
-        </div>
+        <div style="font-size:11px; color:var(--text3); font-family:var(--mono);"><span style="color:var(--text2);">Ka</span> = A's secret master key with KDC</div>
+        <div style="font-size:11px; color:var(--text3); font-family:var(--mono);"><span style="color:var(--text2);">Kb</span> = B's secret master key with KDC</div>
+        <div style="font-size:11px; color:var(--text3); font-family:var(--mono);"><span style="color:var(--text2);">Ks</span> = session key (generated by KDC)</div>
+        <div style="font-size:11px; color:var(--text3); font-family:var(--mono);"><span style="color:var(--text2);">N1, N2</span> = nonces (random numbers used once)</div>
+        <div style="font-size:11px; color:var(--text3); font-family:var(--mono);"><span style="color:var(--text2);">f(N2)</span> = N2 - 1 (or any agreed transform)</div>
       </div>
-
     </div>
   </div>
 
-  <!-- CHALLENGES -->
   <div class="section-title">Challenges</div>
   <div class="challenges">
 
@@ -730,21 +606,14 @@
         <div class="story-box">
           Alice wants to communicate securely with Bob. She contacts the KDC with her request and a nonce <strong style="color:var(--amber)">N₁ = 4829</strong>.
           The KDC responds with an encrypted package (Step 2). The packet was accidentally logged in Base64.
-          find the hidden flag inside.
+          Decode it and find the hidden flag inside.
         </div>
-
         <div class="data-block">
           <div class="data-label">CAPTURED PACKET — STEP 2 RESPONSE</div>
           eyAidXNlciI6ICJBbGljZSIsICJ0YXJnZXQiOiAiQm9iIiwgIk4xIjogIjQ4MjkiLCAic2Vzc2lvbl9rZXkiOiAiS3NfQUJDXzc3NyIsICJlbmNyeXB0ZWRfZm9yX2IiOiAiRV9LYlsga3NfQUJDXzc3NywgSURfQWxpY2UgXSIsICJmbGFnIjogIklFRUVfQ1lCe04xX0lzX1RoZV9Ob25jZX0iIH0=
         </div>
-
-        
-
         <button class="hint-toggle" onclick="toggleHint(this)">▸ show hint</button>
-        <div class="hint-content">
-          CyberChef 
-        </div>
-
+        <div class="hint-content">Use CyberChef → "From Base64", or Python: <span style="color:#7fff7f">import base64; print(base64.b64decode("...").decode())</span>. Read every field in the result carefully.</div>
         <div class="flag-zone">
           <div class="flag-label">submit flag</div>
           <div class="flag-row">
@@ -775,10 +644,9 @@
         <div class="story-box">
           After the session key <strong style="color:var(--amber)">Ks</strong> is established, Bob sends Alice
           <strong style="color:var(--amber)">E_Ks[N₂]</strong> (Step 4).
-          An attacker intercepted this message and tried to replay it to Alice 30 minutes later — pretending to be Bob.
-          Alice must verify Bob's identity using Step 5. Analyze the logs below to answer the questions and earn the flag.
+          An attacker intercepted this message and tried to replay it to Alice 30 minutes later.
+          Analyze the logs and answer the questions to earn the flag.
         </div>
-
         <div class="data-block" style="color:var(--text); white-space:pre-line; font-size:11px;">
 <div class="data-label">KDC AUTHENTICATION LOG</div>[09:00] A → KDC : Request ‖ N1=7731
 [09:00] KDC → A : E_Ka[ Ks ‖ Request ‖ N1=7731 ‖ E_Kb(Ks, ID_A) ]
@@ -788,19 +656,13 @@
 [09:30] ATTACKER → A : E_Ks[ N2=5544 ]   ← REPLAYED Step 4
 [09:30] A → ATTACKER: ???</div>
         </div>
-
         <ul class="task-list">
-          <li>Q1: What value should Alice send back in Step 5 to a legitimate Bob? (format: just the number)</li>
-          <li>Q2: Why does replaying N₂=5544 at 09:30 fail to fool Alice? (think about what f(N₂) proves)</li>
-          <li>Q3: What is this attack called — where an old message is re-sent to impersonate a party?</li>
+          <li>Q1: What value should Alice send back in Step 5 to a legitimate Bob?</li>
+          <li>Q2: Why does replaying N₂=5544 at 09:30 fail to fool Alice?</li>
+          <li>Q3: What is this attack called? — The flag is: <span style="color:var(--amber)">IEEE_CYB{attack_name}</span> with underscores, no spaces</li>
         </ul>
-        <p style="font-size:11px; color:var(--text3); margin-top:8px;">The flag is formed from your answers: <span style="color:var(--amber)">IEEE_CYB{[answer_to_Q3]}</span> — combine the attack name with underscores, no spaces.</p>
-
         <button class="hint-toggle" onclick="toggleHint(this)">▸ show hint</button>
-        <div class="hint-content">
-          f(N₂) in this protocol = N₂ − 1. The attacker can replay the captured E_Ks[N₂], but they cannot produce the correct f(N₂) response because they don't have Ks to decrypt it.
-        </div>
-
+        <div class="hint-content">f(N₂) = N₂ − 1. The attacker replays E_Ks[N₂] but cannot produce the correct f(N₂) without Ks. The attack name is two words.</div>
         <div class="flag-zone">
           <div class="flag-label">submit flag</div>
           <div class="flag-row">
@@ -829,31 +691,21 @@
       </div>
       <div class="card-body">
         <div class="story-box">
-          The attacker intercepted 5 packets from a full KDC session between Alice and Bob.
-          Each packet is encoded. Your job is to match each packet to the correct step number (1–5),
-          explain what it contains, and identify which step reveals a critical weakness
-          — what happens if it's compromised? The flag is hidden in the correctly ordered sequence.
+          The attacker intercepted 5 packets from a full KDC session. Arrange them in the correct protocol order (Steps 1–5). The flag is built from the correct sequence of packet letters.
         </div>
-
         <div class="data-block" style="white-space:pre-line; font-size:11px; color:var(--text);">
 <div class="data-label">SHUFFLED INTERCEPTED PACKETS</div>[PKT-A] E_Ks[ f(N2) ]
 [PKT-B] E_Ka[ Ks ‖ Request ‖ N1 ‖ E_Kb(Ks, ID_A) ]
 [PKT-C] E_Kb[ Ks ‖ ID_A ]
 [PKT-D] Request ‖ N1
 [PKT-E] E_Ks[ N2 ]</div>
-
         <ul class="task-list">
-          <li>Arrange the packets in the correct protocol order: PKT-? → PKT-? → PKT-? → PKT-? → PKT-?</li>
-          <li>Which packet, if decrypted by an attacker, gives them the session key Ks directly?</li>
-          <li>The flag is built from the correct order: <span style="color:var(--amber)">IEEE_CYB{D_B_C_E_A}</span> — verify your answer first</li>
+          <li>Arrange the packets in correct protocol order: PKT-? → PKT-? → PKT-? → PKT-? → PKT-?</li>
+          <li>Which packet, if decrypted by an attacker, exposes the session key Ks directly?</li>
+          <li>Submit your answer as: <span style="color:var(--amber)">IEEE_CYB{X_X_X_X_X}</span> using your ordered letters</li>
         </ul>
-
         <button class="hint-toggle" onclick="toggleHint(this)">▸ show hint</button>
-        <div class="hint-content">
-          Follow the protocol diagram exactly. Step 1 is what A sends to KDC to start everything.
-          Think about who sends each packet and to whom. Steps 3, 4, 5 happen between A and B only — no KDC involved.
-        </div>
-
+        <div class="hint-content">Follow the diagram. Step 1 = A sends to KDC to start. Steps 3, 4, 5 are only between A and B — no KDC.</div>
         <div class="flag-zone">
           <div class="flag-label">submit flag</div>
           <div class="flag-row">
@@ -892,11 +744,10 @@
     </div>
   </div>
 
-  <!-- BONUS -->
   <div style="background:var(--panel); border:1px solid var(--border); border-radius:6px; padding:20px; margin-top:24px;">
     <div class="section-title" style="margin-bottom:14px;">Bonus discussion — no flag</div>
     <ul class="task-list">
-      <li>Why does the KDC need to know Ka (A's master key) and Kb (B's master key) in advance? What is this called?</li>
+      <li>Why does the KDC need to know Ka and Kb in advance? What is this called?</li>
       <li>What is the single point of failure in this architecture? How does Kerberos address it?</li>
       <li>In Step 2, why does the KDC include the original Request and N₁ inside the encrypted response?</li>
       <li>If an attacker learns Ks — which steps are compromised? Which are still safe?</li>
@@ -911,36 +762,31 @@
 </div>
 
 <script>
-  // Helper to hash the input
-  async function _h(s) {
-    // We removed .toUpperCase() so it matches your mixed-case flags
-    const b = new TextEncoder().encode(s.trim()); 
-    const r = await crypto.subtle.digest('SHA-256', b);
-    return Array.from(new Uint8Array(r)).map(x => x.toString(16).padStart(2, '0')).join('');
-} catch (e) {
-      console.error("Crypto failed. Are you running on HTTPS or Localhost?");
-      return "";
-    }
-  };
-
+  
   const FLAGS = {
-    1: 'd7c6906cd197585060965e4b9f9bcbf9819aa21434208363b19ca3dd4572feea',
-    2: 'ea8364974dc7e716a7077ee82efd298737fcde455141af4e7ccaceb4886a1a35',
+    1: 'd524e97e30e3f6e1b290da164ec93a06ee13a95af99294a1ebdc1444e81cf5c2',
+    2: '24ad5affa171d11863838173cc95b2fa42d9fefb0472ab55da768b3a0a5fda78',
     3: '8ab8ba92e98f441a43dccc8d3d8e02ef69e3222e0c4dbdbc9699f6e70232ef03'
   };
 
   let score = 0;
   const solved = { 1: false, 2: false, 3: false };
 
+  async function sha256(str) {
+    const bytes = new TextEncoder().encode(str);
+    const buffer = await crypto.subtle.digest('SHA-256', bytes);
+    return Array.from(new Uint8Array(buffer)).map(x => x.toString(16).padStart(2, '0')).join('');
+  }
+
   async function checkFlag(n) {
     const input = document.getElementById('flag' + n);
     const fb = document.getElementById('fb' + n);
-    const val = input.value;
+    const raw = input.value.trim();
+    if (!raw) return;
 
-    if (!val.trim()) return;
-
-    const hashedInput = await _h(val);
-    const correct = (hashedInput === FLAGS[n]);
+    // Hash the uppercased input and compare to stored hash
+    const hashed = await sha256(raw.toUpperCase());
+    const correct = (hashed === FLAGS[n]);
 
     input.classList.remove('correct', 'wrong');
     fb.className = 'flag-feedback';
@@ -949,7 +795,8 @@
       if (!solved[n]) {
         solved[n] = true;
         score += 100;
-        document.getElementById('total-score').innerHTML = `${score} <span style="font-size:16px;color:var(--text3)">/ 300</span>`;
+        document.getElementById('total-score').innerHTML =
+          `${score} <span style="font-size:16px;color:var(--text3)">/ 300</span>`;
         document.getElementById('sc' + n).textContent = '[ solved ]';
         document.getElementById('sc' + n).className = 'score-status done';
       }
@@ -961,14 +808,21 @@
       input.classList.add('wrong');
       fb.classList.add('fail');
       fb.textContent = '✘ incorrect flag — keep trying';
-      setTimeout(() => { input.classList.remove('wrong'); }, 600);
+      setTimeout(() => input.classList.remove('wrong'), 600);
     }
   }
 
-  // Basic anti-copy/inspect (Keep it, but remember it's just a speed bump!)
+  function toggleHint(btn) {
+    const hint = btn.nextElementSibling;
+    const open = hint.classList.toggle('open');
+    btn.textContent = (open ? '▾ hide hint' : '▸ show hint');
+  }
+
   document.addEventListener('contextmenu', e => e.preventDefault());
   document.addEventListener('keydown', e => {
-    if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && ['I','J','C'].includes(e.key)) || (e.ctrlKey && e.key === 'U')) {
+    if (e.key === 'F12' ||
+        (e.ctrlKey && e.shiftKey && ['I','J','C'].includes(e.key)) ||
+        (e.ctrlKey && e.key === 'U')) {
       e.preventDefault();
     }
   });
